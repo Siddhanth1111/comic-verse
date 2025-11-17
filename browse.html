@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Browse Comics | ComicVerse Hub</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <div class="bat-logo">◆</div>
+                <span class="logo-text">ComicVerse</span>
+                <span class="logo-accent">HUB</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="browse.html" class="nav-link active">Browse Comics</a></li>
+                <li><a href="cart.html" class="nav-link cart-link">
+                    Cart <span class="cart-count" id="cart-count-nav">0</span>
+                </a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Browse Header -->
+    <section class="browse-header">
+        <div class="container">
+            <h1 class="page-title">Browse Comics</h1>
+            <p class="page-subtitle">Explore Gotham's finest collection</p>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="container">
+            <div class="search-container">
+                <input 
+                    type="text" 
+                    id="search-input" 
+                    class="search-input" 
+                    placeholder="Search by title, character, writer, or description..."
+                >
+                <button class="search-btn" id="search-btn">
+                    <span class="search-icon">🔍</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters and Sort -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-container">
+                <div class="filter-group">
+                    <label for="publisher-filter" class="filter-label">Publisher</label>
+                    <select id="publisher-filter" class="filter-select">
+                        <option value="all">All Publishers</option>
+                        <option value="Marvel">Marvel</option>
+                        <option value="DC">DC</option>
+                        <option value="Image">Image</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="character-filter" class="filter-label">Character</label>
+                    <select id="character-filter" class="filter-select">
+                        <option value="all">All Characters</option>
+                        <option value="Spider-Man">Spider-Man</option>
+                        <option value="Batman">Batman</option>
+                        <option value="Superman">Superman</option>
+                        <option value="Iron Man">Iron Man</option>
+                        <option value="Wonder Woman">Wonder Woman</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="genre-filter" class="filter-label">Genre</label>
+                    <select id="genre-filter" class="filter-select">
+                        <option value="all">All Genres</option>
+                        <option value="Superhero">Superhero</option>
+                        <option value="Action">Action</option>
+                        <option value="Adventure">Adventure</option>
+                        <option value="Sci-Fi">Sci-Fi</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="sort-select" class="filter-label">Sort By</label>
+                    <select id="sort-select" class="filter-select">
+                        <option value="title-asc">Title (A-Z)</option>
+                        <option value="title-desc">Title (Z-A)</option>
+                        <option value="price-asc">Price (Low-High)</option>
+                        <option value="price-desc">Price (High-Low)</option>
+                        <option value="date-desc">Release Date (Newest)</option>
+                        <option value="date-asc">Release Date (Oldest)</option>
+                    </select>
+                </div>
+                <button class="btn btn-reset" id="reset-filters">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comics Grid -->
+    <section class="section browse-comics">
+        <div class="container">
+            <div class="results-info">
+                <p id="results-count">Showing all comics</p>
+            </div>
+            <div class="comics-grid" id="browse-grid"></div>
+            <div class="no-results" id="no-results" style="display: none;">
+                <p>No comics found matching your criteria. Try adjusting your filters or search.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">ComicVerse Hub</h3>
+                    <p class="footer-text">Your ultimate destination for the greatest comic book stories ever told.</p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse Comics</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Publishers</h4>
+                    <ul class="footer-links">
+                        <li><a href="browse.html?publisher=Marvel">Marvel Comics</a></li>
+                        <li><a href="browse.html?publisher=DC">DC Comics</a></li>
+                        <li><a href="browse.html?publisher=Image">Image Comics</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 ComicVerse Hub. Gotham's Finest Collection</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="comics.js"></script>
+    <script src="browse.js"></script>
+</body>
+</html>
